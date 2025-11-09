@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+    <typeAliases>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.training"/>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.learning"/>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.ticket"/>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.tickethistory"/>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.candidate"/>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.validate"/>
+        <package name="tw.fengqing.ddd.eam.valueadded.trainingcontext.domain.notification"/>
+    </typeAliases>
+    <mappers>
+        <mapper resource="mapper/TrainingMapper.xml"/>
+        <mapper resource="mapper/LearningMapper.xml"/>
+        <mapper resource="mapper/TicketMapper.xml"/>
+        <mapper resource="mapper/TicketHistoryMapper.xml"/>
+        <mapper resource="mapper/CandidateMapper.xml"/>
+        <mapper resource="mapper/MailTemplateMapper.xml"/>
+        <mapper resource="mapper/ValidDateMapper.xml"/>
+    </mappers>
+</configuration>
